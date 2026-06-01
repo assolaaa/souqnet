@@ -1,0 +1,5 @@
+target/
+jdeploy-bundle/
+.jdeploy/
+*.log
+*.class
